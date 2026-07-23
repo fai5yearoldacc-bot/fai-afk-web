@@ -1,0 +1,28 @@
+{
+  "name": "fai-afk-web",
+  "version": "2.0.0",
+  "description": "Fai AFK WEB - Advanced Minecraft AFK Bot with Web Console",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "minecraft",
+    "afk",
+    "bot",
+    "mineflayer",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mineflayer": "^4.20.1",
+    "mineflayer-pathfinder": "^2.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
